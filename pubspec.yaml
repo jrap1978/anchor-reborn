@@ -27,6 +27,9 @@ dependencies:
   audio_session: ^0.1.16
   just_audio: ^0.9.34
   
+  # In-App Purchases
+  in_app_purchase: ^3.0.0
+  
   # UI/UX
   flutter_svg: ^2.0.0
   google_fonts: ^6.0.0
@@ -50,6 +53,7 @@ flutter:
     - assets/meditations/
     - assets/education/
     - assets/sounds/
+    - assets/bonus/
   
   fonts:
     - family: Poppins
